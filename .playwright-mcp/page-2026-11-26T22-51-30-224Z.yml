@@ -1,0 +1,347 @@
+- generic [ref=e7]:
+  - generic [ref=e8]:
+    - link "Skip to main content" [ref=e9] [cursor=pointer]:
+      - /url: "#pageContent"
+    - generic [ref=e11]:
+      - generic [ref=e12]:
+        - generic [ref=e13]:
+          - link [ref=e14] [cursor=pointer]:
+            - /url: /
+            - img "Grafana" [ref=e15]
+          - link "Grafana" [ref=e16] [cursor=pointer]:
+            - /url: /
+        - button "Close menu" [ref=e17] [cursor=pointer]
+      - navigation "Navigation" [ref=e20]:
+        - list "Navigation" [ref=e25]:
+          - listitem [ref=e26]:
+            - generic [ref=e27]:
+              - link [ref=e30] [cursor=pointer]:
+                - /url: /bookmarks
+                - paragraph [ref=e35]: Bookmarks
+              - 'button "Expand section: Bookmarks" [ref=e37] [cursor=pointer]'
+          - listitem [ref=e40]:
+            - generic [ref=e41]:
+              - link [ref=e44] [cursor=pointer]:
+                - /url: /dashboards?starred
+                - paragraph [ref=e49]: Starred
+              - 'button "Expand section: Starred" [ref=e52] [cursor=pointer]'
+          - listitem [ref=e55]:
+            - generic [ref=e56]:
+              - link [ref=e59] [cursor=pointer]:
+                - /url: /dashboards
+                - paragraph [ref=e64]: Dashboards
+              - 'button "Expand section: Dashboards" [ref=e67] [cursor=pointer]'
+          - listitem [ref=e70]:
+            - link [ref=e74] [cursor=pointer]:
+              - /url: /explore
+              - paragraph [ref=e79]: Explore
+          - listitem [ref=e81]:
+            - generic [ref=e82]:
+              - link [ref=e85] [cursor=pointer]:
+                - /url: /drilldown
+                - paragraph [ref=e93]: Drilldown
+              - 'button "Expand section: Drilldown" [ref=e96] [cursor=pointer]'
+          - listitem [ref=e99]:
+            - generic [ref=e100]:
+              - link [ref=e103] [cursor=pointer]:
+                - /url: /a/grafana-assistant-app
+                - paragraph [ref=e109]: AI
+              - 'button "Expand section: AI" [ref=e112] [cursor=pointer]'
+          - listitem [ref=e115]:
+            - generic [ref=e116]:
+              - link [ref=e119] [cursor=pointer]:
+                - /url: /alerting
+                - paragraph [ref=e124]: Alerting
+              - 'button "Expand section: Alerting" [ref=e127] [cursor=pointer]'
+          - listitem [ref=e130]:
+            - generic [ref=e131]:
+              - link [ref=e134] [cursor=pointer]:
+                - /url: /connections
+                - paragraph [ref=e139]: Connections
+              - 'button "Expand section: Connections" [ref=e142] [cursor=pointer]'
+          - listitem [ref=e145]:
+            - generic [ref=e146]:
+              - link [ref=e149] [cursor=pointer]:
+                - /url: /admin
+                - paragraph [ref=e154]: Administration
+              - 'button "Expand section: Administration" [ref=e157] [cursor=pointer]'
+        - separator [ref=e160]
+        - button "Undock menu" [ref=e162] [cursor=pointer]
+    - banner [ref=e165]:
+      - generic [ref=e166]:
+        - generic [ref=e167]:
+          - navigation "Breadcrumbs" [ref=e168]:
+            - list [ref=e169]:
+              - listitem [ref=e170]:
+                - link "Dashboards" [ref=e171] [cursor=pointer]:
+                  - /url: /dashboards
+              - listitem [ref=e175]:
+                - generic [ref=e176]: Rastreabilidade da API
+          - button "Mark \"Rastreabilidade da API\" as favorite" [ref=e177] [cursor=pointer]
+        - generic [ref=e180]:
+          - generic [ref=e182]:
+            - button "Search..." [ref=e186] [cursor=pointer]
+            - generic [ref=e187]: ctrl+k
+          - button "New" [ref=e189] [cursor=pointer]
+          - button "Help" [ref=e195] [cursor=pointer]
+          - button "Open Grafana Assistant" [ref=e199] [cursor=pointer]
+          - button "Profile" [ref=e204] [cursor=pointer]:
+            - img "User avatar" [ref=e205]
+    - main [ref=e208]:
+      - generic [ref=e211]:
+        - generic [ref=e214]:
+          - generic [ref=e215]:
+            - generic [ref=e216]:
+              - button "Move 12h backward" [ref=e217] [cursor=pointer]
+              - 'button "Time range selected: Last 24 hours" [ref=e220] [cursor=pointer]':
+                - generic [ref=e223]: Last 24 hours
+              - button "Move time range forwards" [ref=e228] [cursor=pointer]
+              - button "Zoom out time range" [ref=e231] [cursor=pointer]
+            - generic [ref=e234]:
+              - button "Refresh" [ref=e235] [cursor=pointer]
+              - button "Choose refresh time interval with current interval 10 seconds selected" [ref=e241] [cursor=pointer]:
+                - generic [ref=e242]: 10s
+          - generic [ref=e245]:
+            - generic [ref=e246]:
+              - button "Copy link" [ref=e247] [cursor=pointer]
+              - button "Share" [ref=e250] [cursor=pointer]
+            - button "Enter edit mode" [ref=e253] [cursor=pointer]:
+              - generic [ref=e256]: Edit
+        - generic [ref=e257]:
+          - generic "Dashboard content" [ref=e258]:
+            - generic [ref=e262]:
+              - region "Total de requisições" [ref=e268]:
+                - heading "Total de requisições" [level=2] [ref=e271]
+                - generic "value" [ref=e275]: "51"
+              - region "Taxa de sucesso" [ref=e284]:
+                - heading "Taxa de sucesso" [level=2] [ref=e287]
+                - generic "value" [ref=e291]: 54.90%
+              - region "Respostas com erro" [ref=e300]:
+                - heading "Respostas com erro" [level=2] [ref=e303]
+                - generic "value" [ref=e307]: "23"
+              - region "Latência média" [ref=e316]:
+                - heading "Latência média" [level=2] [ref=e319]
+                - generic "value" [ref=e323]: 48.7 ms
+              - region "Usuários identificados" [ref=e332]:
+                - heading "Usuários identificados" [level=2] [ref=e335]
+                - generic "value" [ref=e339]: "0"
+              - region "Requisições ao longo do tempo" [ref=e348]:
+                - heading "Requisições ao longo do tempo" [level=2] [ref=e351]
+                - table [ref=e367]:
+                  - rowgroup [ref=e368]:
+                    - row [ref=e369]:
+                      - columnheader "Series color" [ref=e370]
+                      - columnheader "Name" [ref=e372] [cursor=pointer]
+                      - columnheader "Total" [ref=e373] [cursor=pointer]
+                  - rowgroup [ref=e374]:
+                    - row [ref=e375]:
+                      - cell [ref=e376]:
+                        - button "Edit color for 2xx" [ref=e377] [cursor=pointer]
+                      - cell [ref=e378]:
+                        - button "2xx" [ref=e379] [cursor=pointer]
+                      - cell "28" [ref=e380]
+                    - row [ref=e381]:
+                      - cell [ref=e382]:
+                        - button "Edit color for 3xx" [ref=e383] [cursor=pointer]
+                      - cell [ref=e384]:
+                        - button "3xx" [ref=e385] [cursor=pointer]
+                      - cell "0" [ref=e386]
+                    - row [ref=e387]:
+                      - cell [ref=e388]:
+                        - button "Edit color for 4xx" [ref=e389] [cursor=pointer]
+                      - cell [ref=e390]:
+                        - button "4xx" [ref=e391] [cursor=pointer]
+                      - cell "9" [ref=e392]
+                    - row [ref=e393]:
+                      - cell [ref=e394]:
+                        - button "Edit color for 5xx" [ref=e395] [cursor=pointer]
+                      - cell [ref=e396]:
+                        - button "5xx" [ref=e397] [cursor=pointer]
+                      - cell "14" [ref=e398]
+              - region "Evolução da latência" [ref=e404]:
+                - heading "Evolução da latência" [level=2] [ref=e407]
+                - table [ref=e423]:
+                  - rowgroup [ref=e424]:
+                    - row [ref=e425]:
+                      - columnheader "Series color" [ref=e426]
+                      - columnheader "Name" [ref=e428] [cursor=pointer]
+                      - columnheader "Mean" [ref=e429] [cursor=pointer]
+                      - columnheader "Max" [ref=e430] [cursor=pointer]
+                  - rowgroup [ref=e431]:
+                    - row [ref=e432]:
+                      - cell [ref=e433]:
+                        - button "Edit color for Média" [ref=e434] [cursor=pointer]
+                      - cell [ref=e435]:
+                        - button "Média" [ref=e436] [cursor=pointer]
+                      - cell "60.3 ms" [ref=e437]
+                      - cell "332 ms" [ref=e438]
+                    - row [ref=e439]:
+                      - cell [ref=e440]:
+                        - button "Edit color for Máxima" [ref=e441] [cursor=pointer]
+                      - cell [ref=e442]:
+                        - button "Máxima" [ref=e443] [cursor=pointer]
+                      - cell "96.5 ms" [ref=e444]
+                      - cell "332 ms" [ref=e445]
+              - region "Distribuição por classe HTTP" [ref=e451]:
+                - heading "Distribuição por classe HTTP" [level=2] [ref=e454]
+                - generic [ref=e456]:
+                  - img [ref=e459]:
+                    - generic [ref=e460]:
+                      - generic [ref=e467]: 2xx - Sucesso55%
+                      - generic [ref=e468]: 5xx - Servidor27%
+                      - generic [ref=e469]: 4xx - Cliente18%
+                  - table [ref=e473]:
+                    - rowgroup [ref=e474]:
+                      - row [ref=e475]:
+                        - columnheader "Series color" [ref=e476]
+                        - columnheader "Name" [ref=e478] [cursor=pointer]
+                        - columnheader "Value" [ref=e479] [cursor=pointer]
+                        - columnheader "Percent" [ref=e480] [cursor=pointer]
+                    - rowgroup [ref=e481]:
+                      - row [ref=e482]:
+                        - cell [ref=e483]:
+                          - button "Edit color for 2xx - Sucesso" [ref=e484] [cursor=pointer]
+                        - cell [ref=e485]:
+                          - button "2xx - Sucesso" [ref=e486] [cursor=pointer]
+                        - cell "28" [ref=e487]
+                        - cell "55%" [ref=e488]
+                      - row [ref=e489]:
+                        - cell [ref=e490]:
+                          - button "Edit color for 5xx - Servidor" [ref=e491] [cursor=pointer]
+                        - cell [ref=e492]:
+                          - button "5xx - Servidor" [ref=e493] [cursor=pointer]
+                        - cell "14" [ref=e494]
+                        - cell "27%" [ref=e495]
+                      - row [ref=e496]:
+                        - cell [ref=e497]:
+                          - button "Edit color for 4xx - Cliente" [ref=e498] [cursor=pointer]
+                        - cell [ref=e499]:
+                          - button "4xx - Cliente" [ref=e500] [cursor=pointer]
+                        - cell "9" [ref=e501]
+                        - cell "18%" [ref=e502]
+              - region "Top 10 endpoints" [ref=e508]:
+                - heading "Top 10 endpoints" [level=2] [ref=e511]
+              - region "Erros recentes" [ref=e528]:
+                - heading "Erros recentes" [level=2] [ref=e531]
+                - grid [ref=e535]:
+                  - row [ref=e536]:
+                    - columnheader "Horário" [ref=e537] [cursor=pointer]:
+                      - button "Horário" [ref=e539]
+                    - columnheader "Request ID" [ref=e543] [cursor=pointer]:
+                      - button "Request ID" [ref=e545]
+                    - columnheader "Método" [ref=e547] [cursor=pointer]:
+                      - button "Método" [ref=e549]
+                    - columnheader "Endpoint" [ref=e551] [cursor=pointer]:
+                      - button "Endpoint" [ref=e553]
+                    - columnheader "Status" [ref=e555] [cursor=pointer]:
+                      - button "Status" [ref=e557]
+                    - columnheader "Duração" [ref=e559] [cursor=pointer]:
+                      - button "Duração" [ref=e561]
+                    - columnheader "Código do erro" [ref=e563] [cursor=pointer]:
+                      - button "Código do erro" [ref=e565]
+                    - columnheader "Usuário" [ref=e567] [cursor=pointer]:
+                      - button "Usuário" [ref=e569]
+                  - row [ref=e571]:
+                    - gridcell "2026-11-26 19:50:06" [ref=e572]
+                    - gridcell "dce65607-2cae-42bf-95b9-c75c6371e85e" [ref=e573]
+                    - gridcell "POST" [ref=e574]
+                    - gridcell "/autenticacao/login" [ref=e575]
+                    - gridcell "401" [ref=e576]
+                    - gridcell "8 ms" [ref=e577]
+                    - gridcell "-" [ref=e578]
+                    - gridcell "-" [ref=e579]
+                  - row [ref=e580]:
+                    - gridcell "2026-11-26 19:48:34" [ref=e581]
+                    - gridcell "6cd611ee-1d19-43a8-81a9-82fd2727e1a4" [ref=e582]
+                    - gridcell "POST" [ref=e583]
+                    - gridcell "/autenticacao/login" [ref=e584]
+                    - gridcell "401" [ref=e585]
+                    - gridcell "11 ms" [ref=e586]
+                    - gridcell "-" [ref=e587]
+                    - gridcell "-" [ref=e588]
+                  - row [ref=e589]:
+                    - gridcell "2026-11-26 19:48:24" [ref=e590]
+                    - gridcell "c543bac6-b9f1-4cfe-8af6-e80046ed9374" [ref=e591]
+                    - gridcell "POST" [ref=e592]
+                    - gridcell "/autenticacao/login" [ref=e593]
+                    - gridcell "401" [ref=e594]
+                    - gridcell "10 ms" [ref=e595]
+                    - gridcell "-" [ref=e596]
+                    - gridcell "-" [ref=e597]
+                  - row [ref=e598]:
+                    - gridcell "2026-11-26 19:45:08" [ref=e599]
+                    - gridcell "af617e4a-d12b-42f0-b5fa-a16d08ba4f00" [ref=e600]
+                    - gridcell "POST" [ref=e601]
+                    - gridcell "/autenticacao/login" [ref=e602]
+                    - gridcell "401" [ref=e603]
+                    - gridcell "21 ms" [ref=e604]
+                    - gridcell "-" [ref=e605]
+                    - gridcell "-" [ref=e606]
+                  - row [ref=e607]:
+                    - gridcell "2026-11-26 19:45:01" [ref=e608]
+                    - gridcell "e2d81f05-02d1-4de7-af63-5a45fecd5d01" [ref=e609]
+                    - gridcell "POST" [ref=e610]
+                    - gridcell "/autenticacao/login" [ref=e611]
+                    - gridcell "401" [ref=e612]
+                    - gridcell "19 ms" [ref=e613]
+                    - gridcell "-" [ref=e614]
+                    - gridcell "-" [ref=e615]
+                  - row [ref=e616]:
+                    - gridcell "2026-11-26 19:44:38" [ref=e617]
+                    - gridcell "a123cea4-2d38-4975-b934-b630d7cbb23c" [ref=e618]
+                    - gridcell "POST" [ref=e619]
+                    - gridcell "/autenticacao/login" [ref=e620]
+                    - gridcell "401" [ref=e621]
+                    - gridcell "13 ms" [ref=e622]
+                    - gridcell "-" [ref=e623]
+                    - gridcell "-" [ref=e624]
+                  - row [ref=e625]:
+                    - gridcell "2026-11-26 19:44:31" [ref=e626]
+                    - gridcell "85a67f2b-5026-4f2e-a74d-534aa756b57c" [ref=e627]
+                    - gridcell "POST" [ref=e628]
+                    - gridcell "/autenticacao/login" [ref=e629]
+                    - gridcell "401" [ref=e630]
+                    - gridcell "20 ms" [ref=e631]
+                    - gridcell "-" [ref=e632]
+                    - gridcell "-" [ref=e633]
+                  - row [ref=e634]:
+                    - gridcell "2026-11-26 19:44:29" [ref=e635]
+                    - gridcell "147970d9-6046-4ef0-8e9a-672437fddffb" [ref=e636]
+                    - gridcell "POST" [ref=e637]
+                    - gridcell "/autenticacao/login" [ref=e638]
+                    - gridcell "401" [ref=e639]
+                    - gridcell "45 ms" [ref=e640]
+                    - gridcell "-" [ref=e641]
+                    - gridcell "-" [ref=e642]
+                  - row [ref=e643]:
+                    - gridcell "2026-11-26 19:44:11" [ref=e644]
+                    - gridcell "007a1c60-2747-4139-aa7c-1b18e3297182" [ref=e645]
+                    - gridcell "POST" [ref=e646]
+                    - gridcell "/autenticacao/login" [ref=e647]
+                    - gridcell "400" [ref=e648]
+                    - gridcell "148 ms" [ref=e649]
+                    - gridcell "-" [ref=e650]
+                    - gridcell "-" [ref=e651]
+                  - row [ref=e652]:
+                    - gridcell "2026-11-26 19:32:42" [ref=e653]
+                    - gridcell "3951309a-e439-4082-a906-44442b97e812" [ref=e654]
+                    - gridcell "GET" [ref=e655]
+                    - gridcell "/bloqueios" [ref=e656]
+                    - gridcell "502" [ref=e657]
+                    - gridcell "7 ms" [ref=e658]
+                    - gridcell "UPSTREAM_UNAVAILABLE" [ref=e659]
+                    - gridcell "-" [ref=e660]
+                  - row [ref=e661]:
+                    - gridcell "2026-11-26 19:32:42" [ref=e662]
+                    - gridcell "90909004-b941-4c47-b98a-fcb122b64228" [ref=e663]
+                    - gridcell "GET" [ref=e664]
+                    - gridcell "/usuarios/2/expediente" [ref=e665]
+                    - gridcell "502" [ref=e666]
+                    - gridcell "8 ms" [ref=e667]
+                    - gridcell "UPSTREAM_UNAVAILABLE" [ref=e668]
+                    - gridcell "-" [ref=e669]
+          - generic [ref=e673]:
+            - button "Export" [ref=e674] [cursor=pointer]
+            - button "Outline" [ref=e678] [cursor=pointer]
+            - button "Hide" [ref=e683] [cursor=pointer]
+  - log [ref=e687]

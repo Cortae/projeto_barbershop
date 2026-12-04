@@ -1,0 +1,26 @@
+[     249ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=f3fc6210:15805
+[  453181ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=f3fc6210:15805
+[  485542ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=f3fc6210:15805
+[  670305ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=f3fc6210:15805
+[  700529ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=f3fc6210:15805
+[  729447ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=f3fc6210:15805
+[  759444ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=f3fc6210:15805
+[  785864ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=f3fc6210:15805
+[  807132ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=f3fc6210:15805
+[ 3502900ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:1083
+[ 3504893ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=f3fc6210:15805
+[ 3627762ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:1083
+[ 3630099ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:1083
+[ 3630204ms] [ERROR] Failed to load resource: net::ERR_NETWORK_IO_SUSPENDED @ http://localhost:5173/src/features/theme/switch-theme/model/ThemeProvider.jsx:1
+[ 3630575ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=f3fc6210:15805
+[ 3695829ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:1083
+[ 4633142ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=f3fc6210:15805
+[ 4938575ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:1083
+[ 7152944ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=f3fc6210:15805
+[ 7717087ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:1083
+[ 9339254ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=f3fc6210:15805
+[ 9677127ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:1083
+[11551773ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:1083
+[11551774ms] [ERROR] Failed to load resource: net::ERR_NETWORK_IO_SUSPENDED @ http://localhost:5173/src/features/theme/switch-theme/index.js:1
+[11551775ms] [ERROR] Failed to load resource: net::ERR_NETWORK_IO_SUSPENDED @ http://localhost:5173/src/shared/ui/index.js:1
+[11554202ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=f3fc6210:15805

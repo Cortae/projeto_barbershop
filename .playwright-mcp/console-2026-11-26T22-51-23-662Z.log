@@ -1,0 +1,8 @@
+[    1151ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3001/apis/userstorage.grafana.app/v0alpha1/namespaces/default/user-storage/saved-queries:dg34mj9uqu0hsd:1
+[    1384ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3001/api/plugins/grafana-assistant-app/resources/api/v1/ofrep/v1/evaluate/flags:1
+[    1385ms] [ERROR] [OFREP] Failed to initialize feature flags: AggregateError: Provider errors occurred: OpenFeature Remote Evaluation Protocol Web Provider: r: The OFREP request failed.
+    at w (http://localhost:3001/public/plugins/grafana-assistant-app/92965.js?_cache=b3520cf326a872df29e7:1:4035)
+    at D (http://localhost:3001/public/plugins/grafana-assistant-app/92965.js?_cache=b3520cf326a872df29e7:1:4186)
+    at e.<anonymous> (http://localhost:3001/public/plugins/grafana-assistant-app/92965.js?_cache=b3520cf326a872df29e7:1:27608)
+    at Generator.next (<anonymous>)
+    at s (http://localhost:3001/public/plugins/grafana-assistant-app/92965.js?_cache=b3520cf326a872df29e7:1:19930) @ http://localhost:3001/public/plugins/grafana-assistant-app/21231.js?_cache=84771291b45efd1168fc:1

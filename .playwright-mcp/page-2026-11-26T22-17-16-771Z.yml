@@ -1,0 +1,149 @@
+- generic [ref=f6e7]:
+  - generic [ref=f6e8]:
+    - link "Skip to main content" [ref=f6e9] [cursor=pointer]:
+      - /url: "#pageContent"
+    - generic [ref=f6e259]:
+      - generic [ref=f6e260]:
+        - generic [ref=f6e261]:
+          - link [ref=f6e262] [cursor=pointer]:
+            - /url: /
+            - img "Grafana" [ref=f6e263]
+          - link "Grafana" [ref=f6e264] [cursor=pointer]:
+            - /url: /
+        - button "Close menu" [ref=f6e265] [cursor=pointer]
+      - navigation "Navigation" [ref=f6e268]:
+        - list "Navigation" [ref=f6e273]:
+          - listitem [ref=f6e274]:
+            - generic [ref=f6e275]:
+              - link [ref=f6e278] [cursor=pointer]:
+                - /url: /bookmarks
+                - paragraph [ref=f6e283]: Bookmarks
+              - 'button "Expand section: Bookmarks" [ref=f6e285] [cursor=pointer]'
+          - listitem [ref=f6e288]:
+            - generic [ref=f6e289]:
+              - link [ref=f6e292] [cursor=pointer]:
+                - /url: /dashboards?starred
+                - paragraph [ref=f6e297]: Starred
+              - 'button "Expand section: Starred" [ref=f6e300] [cursor=pointer]'
+          - listitem [ref=f6e303]:
+            - generic [ref=f6e304]:
+              - link [ref=f6e307] [cursor=pointer]:
+                - /url: /dashboards
+                - paragraph [ref=f6e312]: Dashboards
+              - 'button "Expand section: Dashboards" [ref=f6e315] [cursor=pointer]'
+          - listitem [ref=f6e318]:
+            - link [ref=f6e322] [cursor=pointer]:
+              - /url: /explore
+              - paragraph [ref=f6e327]: Explore
+          - listitem [ref=f6e329]:
+            - generic [ref=f6e330]:
+              - link [ref=f6e333] [cursor=pointer]:
+                - /url: /drilldown
+                - paragraph [ref=f6e341]: Drilldown
+              - 'button "Expand section: Drilldown" [ref=f6e344] [cursor=pointer]'
+          - listitem [ref=f6e347]:
+            - generic [ref=f6e348]:
+              - link [ref=f6e351] [cursor=pointer]:
+                - /url: /a/grafana-assistant-app
+                - paragraph [ref=f6e357]: AI
+              - 'button "Expand section: AI" [ref=f6e360] [cursor=pointer]'
+          - listitem [ref=f6e363]:
+            - generic [ref=f6e364]:
+              - link [ref=f6e367] [cursor=pointer]:
+                - /url: /alerting
+                - paragraph [ref=f6e372]: Alerting
+              - 'button "Expand section: Alerting" [ref=f6e375] [cursor=pointer]'
+          - listitem [ref=f6e378]:
+            - generic [ref=f6e379]:
+              - link [ref=f6e382] [cursor=pointer]:
+                - /url: /connections
+                - paragraph [ref=f6e387]: Connections
+              - 'button "Expand section: Connections" [ref=f6e390] [cursor=pointer]'
+          - listitem [ref=f6e393]:
+            - generic [ref=f6e394]:
+              - link [ref=f6e397] [cursor=pointer]:
+                - /url: /admin
+                - paragraph [ref=f6e402]: Administration
+              - 'button "Expand section: Administration" [ref=f6e405] [cursor=pointer]'
+        - separator [ref=f6e408]
+        - button "Undock menu" [active] [ref=f6e410] [cursor=pointer]
+    - banner [ref=f6e11]:
+      - generic [ref=f6e12]:
+        - generic [ref=f6e13]:
+          - navigation "Breadcrumbs" [ref=f6e21]:
+            - list [ref=f6e22]:
+              - listitem [ref=f6e23]:
+                - link "Dashboards" [ref=f6e24] [cursor=pointer]:
+                  - /url: /dashboards
+              - listitem [ref=f6e28]:
+                - generic [ref=f6e29]: Rastreabilidade da API
+          - button "Mark \"Rastreabilidade da API\" as favorite" [ref=f6e30] [cursor=pointer]
+        - generic [ref=f6e33]:
+          - generic [ref=f6e414]:
+            - button "Search..." [ref=f6e418] [cursor=pointer]
+            - generic [ref=f6e419]: ctrl+k
+          - button "New" [ref=f6e38] [cursor=pointer]
+          - button "Help" [ref=f6e44] [cursor=pointer]
+          - button "Open Grafana Assistant" [ref=f6e48] [cursor=pointer]
+          - button "Profile" [ref=f6e53] [cursor=pointer]:
+            - img "User avatar" [ref=f6e54]
+    - main [ref=f6e57]:
+      - generic [ref=f6e60]:
+        - generic [ref=f6e63]:
+          - generic [ref=f6e64]:
+            - generic [ref=f6e65]:
+              - button "Move 12h backward" [ref=f6e66] [cursor=pointer]
+              - 'button "Time range selected: Last 24 hours" [ref=f6e69] [cursor=pointer]':
+                - generic [ref=f6e72]: Last 24 hours
+              - button "Move time range forwards" [ref=f6e77] [cursor=pointer]
+              - button "Zoom out time range" [ref=f6e80] [cursor=pointer]
+            - generic [ref=f6e83]:
+              - button "Refresh" [ref=f6e421] [cursor=pointer]
+              - button "Choose refresh time interval with current interval 10 seconds selected" [ref=f6e90] [cursor=pointer]:
+                - generic [ref=f6e91]: 10s
+          - generic [ref=f6e94]:
+            - generic [ref=f6e95]:
+              - button "Copy link" [ref=f6e96] [cursor=pointer]
+              - button "Share" [ref=f6e99] [cursor=pointer]
+            - button "Enter edit mode" [ref=f6e102] [cursor=pointer]:
+              - generic [ref=f6e105]: Edit
+        - generic [ref=f6e106]:
+          - generic "Dashboard content" [ref=f6e107]:
+            - generic [ref=f6e111]:
+              - region "Total de requisições" [ref=f6e117]:
+                - heading "Total de requisições" [level=2] [ref=f6e120]
+                - generic "value" [ref=f6e124]: "0"
+              - region "Taxa de sucesso" [ref=f6e133]:
+                - heading "Taxa de sucesso" [level=2] [ref=f6e136]
+                - generic "value" [ref=f6e140]
+              - region "Respostas com erro" [ref=f6e146]:
+                - heading "Respostas com erro" [level=2] [ref=f6e149]
+                - generic "value" [ref=f6e153]
+              - region "Latência média" [ref=f6e159]:
+                - heading "Latência média" [level=2] [ref=f6e162]
+                - generic "value" [ref=f6e166]
+              - region "Usuários identificados" [ref=f6e172]:
+                - heading "Usuários identificados" [level=2] [ref=f6e175]
+                - generic "value" [ref=f6e179]: "0"
+              - region "Requisições ao longo do tempo" [ref=f6e188]:
+                - heading "Requisições ao longo do tempo" [level=2] [ref=f6e191]
+                - generic [ref=f6e192]: No data
+              - region "Evolução da latência" [ref=f6e200]:
+                - heading "Evolução da latência" [level=2] [ref=f6e203]
+                - generic [ref=f6e204]: No data
+              - region "Distribuição por classe HTTP" [ref=f6e212]:
+                - heading "Distribuição por classe HTTP" [level=2] [ref=f6e215]
+                - generic [ref=f6e216]: No data
+              - region "Top 10 endpoints" [ref=f6e224]:
+                - heading "Top 10 endpoints" [level=2] [ref=f6e227]
+                - generic [ref=f6e228]: No data
+              - region "Erros recentes" [ref=f6e236]:
+                - heading "Erros recentes" [level=2] [ref=f6e239]
+                - generic [ref=f6e240]: No data
+          - generic [ref=f6e244]:
+            - button "Export" [ref=f6e245] [cursor=pointer]
+            - button "Outline" [ref=f6e249] [cursor=pointer]
+            - button "Hide" [ref=f6e254] [cursor=pointer]
+  - generic:
+    - log [ref=f6e258]
+    - tooltip "Undock menu" [ref=f6e429]

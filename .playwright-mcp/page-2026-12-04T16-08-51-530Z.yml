@@ -1,0 +1,70 @@
+- generic [ref=f18e2]:
+  - generic [ref=f18e4]:
+    - banner [ref=f18e5]:
+      - heading "Serviços" [level=1] [ref=f18e6]
+      - button "Ativar tema claro" [ref=f18e8]
+    - main [ref=f18e15]:
+      - list [ref=f18e17]:
+        - listitem [ref=f18e18]:
+          - generic [ref=f18e19]:
+            - generic [ref=f18e20]:
+              - heading "Corte tradicional" [level=3] [ref=f18e21]
+              - paragraph [ref=f18e22]: 30 min · R$ 45,00
+            - generic [ref=f18e23]:
+              - button "Editar Corte tradicional" [ref=f18e24]
+              - button "Desativar Corte tradicional" [ref=f18e28]
+        - listitem [ref=f18e32]:
+          - generic [ref=f18e33]:
+            - generic [ref=f18e34]:
+              - heading "Barba" [level=3] [ref=f18e35]
+              - paragraph [ref=f18e36]: 20 min · R$ 30,00
+            - generic [ref=f18e37]:
+              - button "Editar Barba" [ref=f18e38]
+              - button "Desativar Barba" [ref=f18e42]
+        - listitem [ref=f18e46]:
+          - generic [ref=f18e47]:
+            - generic [ref=f18e48]:
+              - heading "Corte + barba" [level=3] [ref=f18e49]
+              - paragraph [ref=f18e50]: 50 min · R$ 65,00
+            - generic [ref=f18e51]:
+              - button "Editar Corte + barba" [ref=f18e52]
+              - button "Desativar Corte + barba" [ref=f18e56]
+        - listitem [ref=f18e60]:
+          - generic [ref=f18e61]:
+            - generic [ref=f18e62]:
+              - heading "Degradê" [level=3] [ref=f18e63]
+              - paragraph [ref=f18e64]: 40 min · R$ 50,00
+            - generic [ref=f18e65]:
+              - button "Editar Degradê" [ref=f18e66]
+              - button "Desativar Degradê" [ref=f18e70]
+        - listitem [ref=f18e74]:
+          - generic [ref=f18e75]:
+            - generic [ref=f18e76]:
+              - heading "Sobrancelha" [level=3] [ref=f18e77]
+              - paragraph [ref=f18e78]: 10 min · R$ 15,00
+            - generic [ref=f18e79]:
+              - button "Editar Sobrancelha" [ref=f18e80]
+              - button "Desativar Sobrancelha" [ref=f18e84]
+        - listitem [ref=f18e139]:
+          - generic [ref=f18e140]:
+            - generic [ref=f18e141]:
+              - heading "Produto UAT 20261204 1308" [level=3] [ref=f18e142]
+              - paragraph [ref=f18e143]: 45 min · R$ 79,90
+            - generic [ref=f18e144]:
+              - button "Editar Produto UAT 20261204 1308" [ref=f18e145]
+              - button "Desativar Produto UAT 20261204 1308" [ref=f18e149]
+    - button "Novo serviço" [active] [ref=f18e88]
+    - navigation "Principal" [ref=f18e90]:
+      - link "Início" [ref=f18e91] [cursor=pointer]:
+        - /url: /
+      - link "Agenda" [ref=f18e96] [cursor=pointer]:
+        - /url: /agenda
+      - link "Clientes" [ref=f18e100] [cursor=pointer]:
+        - /url: /clientes
+      - link "Financeiro" [ref=f18e107] [cursor=pointer]:
+        - /url: /financeiro
+      - link "Serviços" [ref=f18e112] [cursor=pointer]:
+        - /url: /servicos
+  - generic:
+    - status:
+      - generic: Serviço salvo.

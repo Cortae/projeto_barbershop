@@ -1,0 +1,6 @@
+[     102ms] TypeError: Cannot read properties of undefined (reading 'local')
+    at storageGet (http://127.0.0.1:4174/panel.js:179:25)
+    at initializeTheme (http://127.0.0.1:4174/panel.js:52:24)
+    at init (http://127.0.0.1:4174/panel.js:357:9)
+    at http://127.0.0.1:4174/panel.js:385:1
+[     104ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:4174/favicon.ico:1

@@ -1,0 +1,82 @@
+- generic [ref=e2]:
+  - generic [ref=e273]:
+    - banner [ref=e274]:
+      - heading "Clientes" [level=1] [ref=e275]
+      - button "Ativar tema claro" [ref=e277]
+    - main [ref=e284]:
+      - generic [ref=e285]:
+        - generic [ref=e286]:
+          - generic [ref=e287]: Buscar por nome ou telefone
+          - searchbox "Buscar por nome ou telefone" [ref=e288]
+        - list [ref=e289]:
+          - listitem [ref=e290]:
+            - 'button "André Lima 11981110003 Último corte: —" [ref=e291]':
+              - generic [ref=e292]:
+                - heading "André Lima" [level=3] [ref=e293]
+                - paragraph [ref=e294]: "11981110003"
+                - generic [ref=e295]: "Último corte: —"
+          - listitem [ref=e299]:
+            - 'button "Bruno Martins 11981110004 Último corte: —" [ref=e300]':
+              - generic [ref=e301]:
+                - heading "Bruno Martins" [level=3] [ref=e302]
+                - paragraph [ref=e303]: "11981110004"
+                - generic [ref=e304]: "Último corte: —"
+          - listitem [ref=e308]:
+            - 'button "Cliente UAT 20261204 0953 11995540953 Último corte: —" [ref=e309]':
+              - generic [ref=e310]:
+                - heading "Cliente UAT 20261204 0953" [level=3] [ref=e311]
+                - paragraph [ref=e312]: "11995540953"
+                - generic [ref=e313]: "Último corte: —"
+          - listitem [ref=e317]:
+            - 'button "Diego Carvalho 11981110008 Último corte: —" [ref=e318]':
+              - generic [ref=e319]:
+                - heading "Diego Carvalho" [level=3] [ref=e320]
+                - paragraph [ref=e321]: "11981110008"
+                - generic [ref=e322]: "Último corte: —"
+          - listitem [ref=e326]:
+            - 'button "Felipe Souza 11981110005 Último corte: —" [ref=e327]':
+              - generic [ref=e328]:
+                - heading "Felipe Souza" [level=3] [ref=e329]
+                - paragraph [ref=e330]: "11981110005"
+                - generic [ref=e331]: "Último corte: —"
+          - listitem [ref=e335]:
+            - 'button "Gustavo Rocha 11981110006 Último corte: —" [ref=e336]':
+              - generic [ref=e337]:
+                - heading "Gustavo Rocha" [level=3] [ref=e338]
+                - paragraph [ref=e339]: "11981110006"
+                - generic [ref=e340]: "Último corte: —"
+          - listitem [ref=e344]:
+            - 'button "João Ferreira 11981110002 Último corte: —" [ref=e345]':
+              - generic [ref=e346]:
+                - heading "João Ferreira" [level=3] [ref=e347]
+                - paragraph [ref=e348]: "11981110002"
+                - generic [ref=e349]: "Último corte: —"
+          - listitem [ref=e353]:
+            - 'button "Matheus Ribeiro 11981110007 Último corte: 13/10/2026 Pendente" [ref=e354]':
+              - generic [ref=e355]:
+                - heading "Matheus Ribeiro" [level=3] [ref=e356]
+                - paragraph [ref=e357]: "11981110007"
+                - generic [ref=e358]:
+                  - generic [ref=e359]: "Último corte: 13/10/2026"
+                  - generic [ref=e360]: Pendente
+          - listitem [ref=e366]:
+            - 'button "Pedro Oliveira 11981110001 Último corte: —" [ref=e367]':
+              - generic [ref=e368]:
+                - heading "Pedro Oliveira" [level=3] [ref=e369]
+                - paragraph [ref=e370]: "11981110001"
+                - generic [ref=e371]: "Último corte: —"
+    - button "Novo cliente" [ref=e375]
+    - navigation "Principal" [ref=e377]:
+      - link "Início" [ref=e378] [cursor=pointer]:
+        - /url: /
+      - link "Agenda" [ref=e383] [cursor=pointer]:
+        - /url: /agenda
+      - link "Clientes" [ref=e387] [cursor=pointer]:
+        - /url: /clientes
+      - link "Financeiro" [ref=e394] [cursor=pointer]:
+        - /url: /financeiro
+      - link "Serviços" [ref=e399] [cursor=pointer]:
+        - /url: /servicos
+  - generic:
+    - status:
+      - generic: Cliente salvo.

@@ -1,0 +1,35 @@
+- generic [ref=e211]:
+  - banner [ref=e212]:
+    - button "Voltar" [ref=e214]
+    - heading "Novo cliente" [level=1] [ref=e217]
+    - button "Ativar tema claro" [ref=e219]
+  - main [ref=e226]:
+    - region "Dados do cliente" [ref=e228]:
+      - generic [ref=e229]:
+        - generic [ref=e230]:
+          - generic [ref=e231]: Nome *
+          - textbox "Nome" [ref=e232]:
+            - /placeholder: Nome do cliente
+        - generic [ref=e233]:
+          - generic [ref=e234]: Apelido (opcional)
+          - textbox "Apelido (opcional)" [ref=e235]:
+            - /placeholder: Como prefere ser chamado
+        - generic [ref=e236]:
+          - generic [ref=e237]: Telefone *
+          - textbox "Telefone" [ref=e238]:
+            - /placeholder: (11) 90000-0000
+        - generic [ref=e239]:
+          - generic [ref=e240]: Data de nascimento (opcional)
+          - textbox "Data de nascimento (opcional)" [ref=e241]
+        - button "Salvar cliente" [ref=e242]
+  - navigation "Principal" [ref=e243]:
+    - link "Início" [ref=e244] [cursor=pointer]:
+      - /url: /
+    - link "Agenda" [ref=e249] [cursor=pointer]:
+      - /url: /agenda
+    - link "Clientes" [ref=e253] [cursor=pointer]:
+      - /url: /clientes
+    - link "Financeiro" [ref=e260] [cursor=pointer]:
+      - /url: /financeiro
+    - link "Serviços" [ref=e265] [cursor=pointer]:
+      - /url: /servicos
