@@ -12,7 +12,9 @@
     "build": "vite build",
     "preview": "vite preview",
     "lint": "eslint src",
-    "test": "node --test src/entities/appointment/api/appointmentMapper.test.js",
+    "test": "node --test",
+    "test:e2e": "playwright test",
+    "test:e2e:report": "playwright show-report",
     "lint:fix": "eslint src --fix",
     "format": "oxfmt src vite.config.ts",
     "format:check": "oxfmt --check src vite.config.ts"
@@ -28,6 +30,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",
+    "@playwright/test": "^1.65.2",
     "@tailwindcss/vite": "^4.0.0",
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",

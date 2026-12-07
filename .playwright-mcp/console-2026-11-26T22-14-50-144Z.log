@@ -1,0 +1,13 @@
+[    1960ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "username"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:3001/login:1
+[   34053ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://localhost:3001/login:1
+[   38507ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3001/apis/userstorage.grafana.app/v0alpha1/namespaces/default/user-storage/saved-queries:dg34mj9uqu0hsd:1
+[   38923ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3001/apis/dashboard.grafana.app/v2/namespaces/default/dashboards/barbershop-rastreabilidade/dto:1
+[   38927ms] [ERROR] Failed to load dashboard {status: 404, statusText: Not Found, data: Object, config: Object, traceId: undefined} @ http://localhost:3001/public/build/20017.b3339d42a4a5ccf4.js:478
+[   39101ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3001/api/plugins/grafana-assistant-app/resources/api/v1/ofrep/v1/evaluate/flags:1
+[   39103ms] [ERROR] [OFREP] Failed to initialize feature flags: AggregateError: Provider errors occurred: OpenFeature Remote Evaluation Protocol Web Provider: r: The OFREP request failed.
+    at w (http://localhost:3001/public/plugins/grafana-assistant-app/92965.js?_cache=b3520cf326a872df29e7:1:4035)
+    at D (http://localhost:3001/public/plugins/grafana-assistant-app/92965.js?_cache=b3520cf326a872df29e7:1:4186)
+    at e.<anonymous> (http://localhost:3001/public/plugins/grafana-assistant-app/92965.js?_cache=b3520cf326a872df29e7:1:27608)
+    at Generator.next (<anonymous>)
+    at s (http://localhost:3001/public/plugins/grafana-assistant-app/92965.js?_cache=b3520cf326a872df29e7:1:19930) @ http://localhost:3001/public/plugins/grafana-assistant-app/21231.js?_cache=84771291b45efd1168fc:1
+[   85106ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3001/api/datasources/uid/barbershop-mysql:1

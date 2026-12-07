@@ -1,0 +1,347 @@
+- generic [ref=f3e7]:
+  - generic [ref=f3e8]:
+    - link "Skip to main content" [ref=f3e9] [cursor=pointer]:
+      - /url: "#pageContent"
+    - generic [ref=f3e11]:
+      - generic [ref=f3e12]:
+        - generic [ref=f3e13]:
+          - link [ref=f3e14] [cursor=pointer]:
+            - /url: /
+            - img "Grafana" [ref=f3e15]
+          - link "Grafana" [ref=f3e16] [cursor=pointer]:
+            - /url: /
+        - button "Close menu" [ref=f3e17] [cursor=pointer]
+      - navigation "Navigation" [ref=f3e20]:
+        - list "Navigation" [ref=f3e25]:
+          - listitem [ref=f3e26]:
+            - generic [ref=f3e27]:
+              - link [ref=f3e30] [cursor=pointer]:
+                - /url: /bookmarks
+                - paragraph [ref=f3e35]: Bookmarks
+              - 'button "Expand section: Bookmarks" [ref=f3e37] [cursor=pointer]'
+          - listitem [ref=f3e40]:
+            - generic [ref=f3e41]:
+              - link [ref=f3e44] [cursor=pointer]:
+                - /url: /dashboards?starred
+                - paragraph [ref=f3e49]: Starred
+              - 'button "Expand section: Starred" [ref=f3e52] [cursor=pointer]'
+          - listitem [ref=f3e55]:
+            - generic [ref=f3e56]:
+              - link [ref=f3e59] [cursor=pointer]:
+                - /url: /dashboards
+                - paragraph [ref=f3e64]: Dashboards
+              - 'button "Expand section: Dashboards" [ref=f3e67] [cursor=pointer]'
+          - listitem [ref=f3e70]:
+            - link [ref=f3e74] [cursor=pointer]:
+              - /url: /explore
+              - paragraph [ref=f3e79]: Explore
+          - listitem [ref=f3e81]:
+            - generic [ref=f3e82]:
+              - link [ref=f3e85] [cursor=pointer]:
+                - /url: /drilldown
+                - paragraph [ref=f3e93]: Drilldown
+              - 'button "Expand section: Drilldown" [ref=f3e96] [cursor=pointer]'
+          - listitem [ref=f3e99]:
+            - generic [ref=f3e100]:
+              - link [ref=f3e103] [cursor=pointer]:
+                - /url: /a/grafana-assistant-app
+                - paragraph [ref=f3e109]: AI
+              - 'button "Expand section: AI" [ref=f3e112] [cursor=pointer]'
+          - listitem [ref=f3e115]:
+            - generic [ref=f3e116]:
+              - link [ref=f3e119] [cursor=pointer]:
+                - /url: /alerting
+                - paragraph [ref=f3e124]: Alerting
+              - 'button "Expand section: Alerting" [ref=f3e127] [cursor=pointer]'
+          - listitem [ref=f3e130]:
+            - generic [ref=f3e131]:
+              - link [ref=f3e134] [cursor=pointer]:
+                - /url: /connections
+                - paragraph [ref=f3e139]: Connections
+              - 'button "Expand section: Connections" [ref=f3e142] [cursor=pointer]'
+          - listitem [ref=f3e145]:
+            - generic [ref=f3e146]:
+              - link [ref=f3e149] [cursor=pointer]:
+                - /url: /admin
+                - paragraph [ref=f3e154]: Administration
+              - 'button "Expand section: Administration" [ref=f3e157] [cursor=pointer]'
+        - separator [ref=f3e160]
+        - button "Undock menu" [ref=f3e162] [cursor=pointer]
+    - banner [ref=f3e165]:
+      - generic [ref=f3e166]:
+        - generic [ref=f3e167]:
+          - navigation "Breadcrumbs" [ref=f3e168]:
+            - list [ref=f3e169]:
+              - listitem [ref=f3e170]:
+                - link "Dashboards" [ref=f3e171] [cursor=pointer]:
+                  - /url: /dashboards
+              - listitem [ref=f3e175]:
+                - generic [ref=f3e176]: Rastreabilidade da API
+          - button "Mark \"Rastreabilidade da API\" as favorite" [ref=f3e177] [cursor=pointer]
+        - generic [ref=f3e180]:
+          - generic [ref=f3e182]:
+            - button "Search..." [ref=f3e186] [cursor=pointer]
+            - generic [ref=f3e187]: ctrl+k
+          - button "New" [ref=f3e189] [cursor=pointer]
+          - button "Help" [ref=f3e195] [cursor=pointer]
+          - button "Open Grafana Assistant" [ref=f3e199] [cursor=pointer]
+          - button "Profile" [ref=f3e204] [cursor=pointer]:
+            - img "User avatar" [ref=f3e205]
+    - main [ref=f3e208]:
+      - generic [ref=f3e211]:
+        - generic [ref=f3e214]:
+          - generic [ref=f3e215]:
+            - generic [ref=f3e216]:
+              - button "Move 12h backward" [ref=f3e217] [cursor=pointer]
+              - 'button "Time range selected: Last 24 hours" [ref=f3e220] [cursor=pointer]':
+                - generic [ref=f3e223]: Last 24 hours
+              - button "Move time range forwards" [ref=f3e228] [cursor=pointer]
+              - button "Zoom out time range" [ref=f3e231] [cursor=pointer]
+            - generic [ref=f3e234]:
+              - button "Refresh" [ref=f3e235] [cursor=pointer]
+              - button "Choose refresh time interval with current interval 10 seconds selected" [ref=f3e241] [cursor=pointer]:
+                - generic [ref=f3e242]: 10s
+          - generic [ref=f3e245]:
+            - generic [ref=f3e246]:
+              - button "Copy link" [ref=f3e247] [cursor=pointer]
+              - button "Share" [ref=f3e250] [cursor=pointer]
+            - button "Enter edit mode" [ref=f3e253] [cursor=pointer]:
+              - generic [ref=f3e256]: Edit
+        - generic [ref=f3e257]:
+          - generic "Dashboard content" [ref=f3e258]:
+            - generic [ref=f3e262]:
+              - region "Total de requisições" [ref=f3e268]:
+                - heading "Total de requisições" [level=2] [ref=f3e271]
+                - generic "value" [ref=f3e275]: "51"
+              - region "Taxa de sucesso" [ref=f3e284]:
+                - heading "Taxa de sucesso" [level=2] [ref=f3e287]
+                - generic "value" [ref=f3e291]: 54.90%
+              - region "Respostas com erro" [ref=f3e300]:
+                - heading "Respostas com erro" [level=2] [ref=f3e303]
+                - generic "value" [ref=f3e307]: "23"
+              - region "Latência média" [ref=f3e316]:
+                - heading "Latência média" [level=2] [ref=f3e319]
+                - generic "value" [ref=f3e323]: 48.7 ms
+              - region "Usuários identificados" [ref=f3e332]:
+                - heading "Usuários identificados" [level=2] [ref=f3e335]
+                - generic "value" [ref=f3e339]: "0"
+              - region "Requisições ao longo do tempo" [ref=f3e348]:
+                - heading "Requisições ao longo do tempo" [level=2] [ref=f3e351]
+                - table [ref=f3e367]:
+                  - rowgroup [ref=f3e368]:
+                    - row [ref=f3e369]:
+                      - columnheader "Series color" [ref=f3e370]
+                      - columnheader "Name" [ref=f3e372] [cursor=pointer]
+                      - columnheader "Total" [ref=f3e373] [cursor=pointer]
+                  - rowgroup [ref=f3e374]:
+                    - row [ref=f3e375]:
+                      - cell [ref=f3e376]:
+                        - button "Edit color for 2xx" [ref=f3e377] [cursor=pointer]
+                      - cell [ref=f3e378]:
+                        - button "2xx" [ref=f3e379] [cursor=pointer]
+                      - cell "28" [ref=f3e380]
+                    - row [ref=f3e381]:
+                      - cell [ref=f3e382]:
+                        - button "Edit color for 3xx" [ref=f3e383] [cursor=pointer]
+                      - cell [ref=f3e384]:
+                        - button "3xx" [ref=f3e385] [cursor=pointer]
+                      - cell "0" [ref=f3e386]
+                    - row [ref=f3e387]:
+                      - cell [ref=f3e388]:
+                        - button "Edit color for 4xx" [ref=f3e389] [cursor=pointer]
+                      - cell [ref=f3e390]:
+                        - button "4xx" [ref=f3e391] [cursor=pointer]
+                      - cell "9" [ref=f3e392]
+                    - row [ref=f3e393]:
+                      - cell [ref=f3e394]:
+                        - button "Edit color for 5xx" [ref=f3e395] [cursor=pointer]
+                      - cell [ref=f3e396]:
+                        - button "5xx" [ref=f3e397] [cursor=pointer]
+                      - cell "14" [ref=f3e398]
+              - region "Evolução da latência" [ref=f3e404]:
+                - heading "Evolução da latência" [level=2] [ref=f3e407]
+                - table [ref=f3e423]:
+                  - rowgroup [ref=f3e424]:
+                    - row [ref=f3e425]:
+                      - columnheader "Series color" [ref=f3e426]
+                      - columnheader "Name" [ref=f3e428] [cursor=pointer]
+                      - columnheader "Mean" [ref=f3e429] [cursor=pointer]
+                      - columnheader "Max" [ref=f3e430] [cursor=pointer]
+                  - rowgroup [ref=f3e431]:
+                    - row [ref=f3e432]:
+                      - cell [ref=f3e433]:
+                        - button "Edit color for Média" [ref=f3e434] [cursor=pointer]
+                      - cell [ref=f3e435]:
+                        - button "Média" [ref=f3e436] [cursor=pointer]
+                      - cell "60.3 ms" [ref=f3e437]
+                      - cell "332 ms" [ref=f3e438]
+                    - row [ref=f3e439]:
+                      - cell [ref=f3e440]:
+                        - button "Edit color for Máxima" [ref=f3e441] [cursor=pointer]
+                      - cell [ref=f3e442]:
+                        - button "Máxima" [ref=f3e443] [cursor=pointer]
+                      - cell "96.5 ms" [ref=f3e444]
+                      - cell "332 ms" [ref=f3e445]
+              - region "Distribuição por classe HTTP" [ref=f3e451]:
+                - heading "Distribuição por classe HTTP" [level=2] [ref=f3e454]
+                - generic [ref=f3e456]:
+                  - img [ref=f3e459]:
+                    - generic [ref=f3e460]:
+                      - generic [ref=f3e467]: 2xx - Sucesso55%
+                      - generic [ref=f3e468]: 5xx - Servidor27%
+                      - generic [ref=f3e469]: 4xx - Cliente18%
+                  - table [ref=f3e473]:
+                    - rowgroup [ref=f3e474]:
+                      - row [ref=f3e475]:
+                        - columnheader "Series color" [ref=f3e476]
+                        - columnheader "Name" [ref=f3e478] [cursor=pointer]
+                        - columnheader "Value" [ref=f3e479] [cursor=pointer]
+                        - columnheader "Percent" [ref=f3e480] [cursor=pointer]
+                    - rowgroup [ref=f3e481]:
+                      - row [ref=f3e482]:
+                        - cell [ref=f3e483]:
+                          - button "Edit color for 2xx - Sucesso" [ref=f3e484] [cursor=pointer]
+                        - cell [ref=f3e485]:
+                          - button "2xx - Sucesso" [ref=f3e486] [cursor=pointer]
+                        - cell "28" [ref=f3e487]
+                        - cell "55%" [ref=f3e488]
+                      - row [ref=f3e489]:
+                        - cell [ref=f3e490]:
+                          - button "Edit color for 5xx - Servidor" [ref=f3e491] [cursor=pointer]
+                        - cell [ref=f3e492]:
+                          - button "5xx - Servidor" [ref=f3e493] [cursor=pointer]
+                        - cell "14" [ref=f3e494]
+                        - cell "27%" [ref=f3e495]
+                      - row [ref=f3e496]:
+                        - cell [ref=f3e497]:
+                          - button "Edit color for 4xx - Cliente" [ref=f3e498] [cursor=pointer]
+                        - cell [ref=f3e499]:
+                          - button "4xx - Cliente" [ref=f3e500] [cursor=pointer]
+                        - cell "9" [ref=f3e501]
+                        - cell "18%" [ref=f3e502]
+              - region "Top 10 endpoints" [ref=f3e508]:
+                - heading "Top 10 endpoints" [level=2] [ref=f3e511]
+              - region "Erros recentes" [ref=f3e528]:
+                - heading "Erros recentes" [level=2] [ref=f3e531]
+                - grid [ref=f3e535]:
+                  - row [ref=f3e536]:
+                    - columnheader "Horário" [ref=f3e537] [cursor=pointer]:
+                      - button "Horário" [ref=f3e539]
+                    - columnheader "Request ID" [ref=f3e543] [cursor=pointer]:
+                      - button "Request ID" [ref=f3e545]
+                    - columnheader "Método" [ref=f3e547] [cursor=pointer]:
+                      - button "Método" [ref=f3e549]
+                    - columnheader "Endpoint" [ref=f3e551] [cursor=pointer]:
+                      - button "Endpoint" [ref=f3e553]
+                    - columnheader "Status" [ref=f3e555] [cursor=pointer]:
+                      - button "Status" [ref=f3e557]
+                    - columnheader "Duração" [ref=f3e559] [cursor=pointer]:
+                      - button "Duração" [ref=f3e561]
+                    - columnheader "Código do erro" [ref=f3e563] [cursor=pointer]:
+                      - button "Código do erro" [ref=f3e565]
+                    - columnheader "Usuário" [ref=f3e567] [cursor=pointer]:
+                      - button "Usuário" [ref=f3e569]
+                  - row [ref=f3e571]:
+                    - gridcell "2026-11-26 19:50:06" [ref=f3e572]
+                    - gridcell "dce65607-2cae-42bf-95b9-c75c6371e85e" [ref=f3e573]
+                    - gridcell "POST" [ref=f3e574]
+                    - gridcell "/autenticacao/login" [ref=f3e575]
+                    - gridcell "401" [ref=f3e576]
+                    - gridcell "8 ms" [ref=f3e577]
+                    - gridcell "-" [ref=f3e578]
+                    - gridcell "-" [ref=f3e579]
+                  - row [ref=f3e580]:
+                    - gridcell "2026-11-26 19:48:34" [ref=f3e581]
+                    - gridcell "6cd611ee-1d19-43a8-81a9-82fd2727e1a4" [ref=f3e582]
+                    - gridcell "POST" [ref=f3e583]
+                    - gridcell "/autenticacao/login" [ref=f3e584]
+                    - gridcell "401" [ref=f3e585]
+                    - gridcell "11 ms" [ref=f3e586]
+                    - gridcell "-" [ref=f3e587]
+                    - gridcell "-" [ref=f3e588]
+                  - row [ref=f3e589]:
+                    - gridcell "2026-11-26 19:48:24" [ref=f3e590]
+                    - gridcell "c543bac6-b9f1-4cfe-8af6-e80046ed9374" [ref=f3e591]
+                    - gridcell "POST" [ref=f3e592]
+                    - gridcell "/autenticacao/login" [ref=f3e593]
+                    - gridcell "401" [ref=f3e594]
+                    - gridcell "10 ms" [ref=f3e595]
+                    - gridcell "-" [ref=f3e596]
+                    - gridcell "-" [ref=f3e597]
+                  - row [ref=f3e598]:
+                    - gridcell "2026-11-26 19:45:08" [ref=f3e599]
+                    - gridcell "af617e4a-d12b-42f0-b5fa-a16d08ba4f00" [ref=f3e600]
+                    - gridcell "POST" [ref=f3e601]
+                    - gridcell "/autenticacao/login" [ref=f3e602]
+                    - gridcell "401" [ref=f3e603]
+                    - gridcell "21 ms" [ref=f3e604]
+                    - gridcell "-" [ref=f3e605]
+                    - gridcell "-" [ref=f3e606]
+                  - row [ref=f3e607]:
+                    - gridcell "2026-11-26 19:45:01" [ref=f3e608]
+                    - gridcell "e2d81f05-02d1-4de7-af63-5a45fecd5d01" [ref=f3e609]
+                    - gridcell "POST" [ref=f3e610]
+                    - gridcell "/autenticacao/login" [ref=f3e611]
+                    - gridcell "401" [ref=f3e612]
+                    - gridcell "19 ms" [ref=f3e613]
+                    - gridcell "-" [ref=f3e614]
+                    - gridcell "-" [ref=f3e615]
+                  - row [ref=f3e616]:
+                    - gridcell "2026-11-26 19:44:38" [ref=f3e617]
+                    - gridcell "a123cea4-2d38-4975-b934-b630d7cbb23c" [ref=f3e618]
+                    - gridcell "POST" [ref=f3e619]
+                    - gridcell "/autenticacao/login" [ref=f3e620]
+                    - gridcell "401" [ref=f3e621]
+                    - gridcell "13 ms" [ref=f3e622]
+                    - gridcell "-" [ref=f3e623]
+                    - gridcell "-" [ref=f3e624]
+                  - row [ref=f3e625]:
+                    - gridcell "2026-11-26 19:44:31" [ref=f3e626]
+                    - gridcell "85a67f2b-5026-4f2e-a74d-534aa756b57c" [ref=f3e627]
+                    - gridcell "POST" [ref=f3e628]
+                    - gridcell "/autenticacao/login" [ref=f3e629]
+                    - gridcell "401" [ref=f3e630]
+                    - gridcell "20 ms" [ref=f3e631]
+                    - gridcell "-" [ref=f3e632]
+                    - gridcell "-" [ref=f3e633]
+                  - row [ref=f3e634]:
+                    - gridcell "2026-11-26 19:44:29" [ref=f3e635]
+                    - gridcell "147970d9-6046-4ef0-8e9a-672437fddffb" [ref=f3e636]
+                    - gridcell "POST" [ref=f3e637]
+                    - gridcell "/autenticacao/login" [ref=f3e638]
+                    - gridcell "401" [ref=f3e639]
+                    - gridcell "45 ms" [ref=f3e640]
+                    - gridcell "-" [ref=f3e641]
+                    - gridcell "-" [ref=f3e642]
+                  - row [ref=f3e643]:
+                    - gridcell "2026-11-26 19:44:11" [ref=f3e644]
+                    - gridcell "007a1c60-2747-4139-aa7c-1b18e3297182" [ref=f3e645]
+                    - gridcell "POST" [ref=f3e646]
+                    - gridcell "/autenticacao/login" [ref=f3e647]
+                    - gridcell "400" [ref=f3e648]
+                    - gridcell "148 ms" [ref=f3e649]
+                    - gridcell "-" [ref=f3e650]
+                    - gridcell "-" [ref=f3e651]
+                  - row [ref=f3e652]:
+                    - gridcell "2026-11-26 19:32:42" [ref=f3e653]
+                    - gridcell "3951309a-e439-4082-a906-44442b97e812" [ref=f3e654]
+                    - gridcell "GET" [ref=f3e655]
+                    - gridcell "/bloqueios" [ref=f3e656]
+                    - gridcell "502" [ref=f3e657]
+                    - gridcell "7 ms" [ref=f3e658]
+                    - gridcell "UPSTREAM_UNAVAILABLE" [ref=f3e659]
+                    - gridcell "-" [ref=f3e660]
+                  - row [ref=f3e661]:
+                    - gridcell "2026-11-26 19:32:42" [ref=f3e662]
+                    - gridcell "90909004-b941-4c47-b98a-fcb122b64228" [ref=f3e663]
+                    - gridcell "GET" [ref=f3e664]
+                    - gridcell "/usuarios/2/expediente" [ref=f3e665]
+                    - gridcell "502" [ref=f3e666]
+                    - gridcell "8 ms" [ref=f3e667]
+                    - gridcell "UPSTREAM_UNAVAILABLE" [ref=f3e668]
+                    - gridcell "-" [ref=f3e669]
+          - generic [ref=f3e673]:
+            - button "Export" [ref=f3e674] [cursor=pointer]
+            - button "Outline" [ref=f3e678] [cursor=pointer]
+            - button "Hide" [ref=f3e683] [cursor=pointer]
+  - log [ref=f3e687]

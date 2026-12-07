@@ -1,0 +1,93 @@
+- generic [ref=f1e418]:
+  - banner [ref=f1e419]:
+    - button "Voltar" [ref=f1e421]
+    - heading "Agenda" [level=1] [ref=f1e424]
+    - generic [ref=f1e425]:
+      - button "Ativar tema claro" [ref=f1e426]
+      - button "Mais opções da agenda" [ref=f1e434]
+  - main [ref=f1e439]:
+    - generic [ref=f1e440]:
+      - tablist "Visão da agenda" [ref=f1e441]:
+        - tab "Dia" [selected] [ref=f1e442]
+        - tab "Semana" [ref=f1e443]
+      - generic [ref=f1e444]:
+        - generic [ref=f1e446]:
+          - button "Dia anterior" [ref=f1e447]
+          - generic [ref=f1e450]: Sexta, 04/12
+          - button "Próximo dia" [ref=f1e451]
+        - button "Hoje" [disabled] [ref=f1e454]
+      - list "Legenda" [ref=f1e455]:
+        - listitem [ref=f1e456]: Livre
+        - listitem [ref=f1e458]: Ocupado
+        - listitem [ref=f1e460]: Bloqueado
+      - generic [ref=f1e462]:
+        - generic [ref=f1e463]:
+          - paragraph [ref=f1e464]: Nenhum atendimento neste dia
+          - paragraph [ref=f1e465]: Todos os horários do expediente estão livres.
+          - generic [ref=f1e466]:
+            - button "+ Novo agendamento" [ref=f1e467]
+            - button "Bloquear horário" [ref=f1e468]
+        - list [ref=f1e469]:
+          - listitem [ref=f1e470]:
+            - generic [ref=f1e471]: 09:00
+            - button "Livre às 09:00. Novo agendamento" [ref=f1e472]: Livre
+          - listitem [ref=f1e474]:
+            - generic [ref=f1e475]: 09:30
+            - button "Livre às 09:30. Novo agendamento" [ref=f1e476]: Livre
+          - listitem [ref=f1e478]:
+            - generic [ref=f1e479]: 10:00
+            - button "Livre às 10:00. Novo agendamento" [ref=f1e480]: Livre
+          - listitem [ref=f1e482]:
+            - generic [ref=f1e483]: 10:30
+            - button "Livre às 10:30. Novo agendamento" [ref=f1e484]: Livre
+          - listitem [ref=f1e486]:
+            - generic [ref=f1e487]: 11:00
+            - button "Livre às 11:00. Novo agendamento" [ref=f1e488]: Livre
+          - listitem [ref=f1e490]:
+            - generic [ref=f1e491]: 11:30
+            - button "Livre às 11:30. Novo agendamento" [ref=f1e492]: Livre
+          - listitem [ref=f1e494]:
+            - generic [ref=f1e495]: 12:00
+            - generic [ref=f1e496]: Bloqueado · Intervalo
+          - listitem [ref=f1e501]:
+            - generic [ref=f1e502]: 13:00
+            - button "Livre às 13:00. Novo agendamento" [ref=f1e503]: Livre
+          - listitem [ref=f1e505]:
+            - generic [ref=f1e506]: 13:30
+            - button "Livre às 13:30. Novo agendamento" [ref=f1e507]: Livre
+          - listitem [ref=f1e509]:
+            - generic [ref=f1e510]: 14:00
+            - button "Livre às 14:00. Novo agendamento" [ref=f1e511]: Livre
+          - listitem [ref=f1e513]:
+            - generic [ref=f1e514]: 14:30
+            - button "Livre às 14:30. Novo agendamento" [ref=f1e515]: Livre
+          - listitem [ref=f1e517]:
+            - generic [ref=f1e518]: 15:00
+            - button "Livre às 15:00. Novo agendamento" [ref=f1e519]: Livre
+          - listitem [ref=f1e521]:
+            - generic [ref=f1e522]: 15:30
+            - button "Livre às 15:30. Novo agendamento" [ref=f1e523]: Livre
+          - listitem [ref=f1e525]:
+            - generic [ref=f1e526]: 16:00
+            - button "Livre às 16:00. Novo agendamento" [ref=f1e527]: Livre
+          - listitem [ref=f1e529]:
+            - generic [ref=f1e530]: 16:30
+            - button "Livre às 16:30. Novo agendamento" [ref=f1e531]: Livre
+          - listitem [ref=f1e533]:
+            - generic [ref=f1e534]: 17:00
+            - button "Livre às 17:00. Novo agendamento" [ref=f1e535]: Livre
+          - listitem [ref=f1e537]:
+            - generic [ref=f1e538]: 17:30
+            - button "Livre às 17:30. Novo agendamento" [ref=f1e539]: Livre
+  - button "Novo agendamento" [ref=f1e541]
+  - navigation "Principal" [ref=f1e543]:
+    - link "Início" [ref=f1e544] [cursor=pointer]:
+      - /url: /
+    - link "Agenda" [ref=f1e549] [cursor=pointer]:
+      - /url: /agenda
+    - link "Clientes" [ref=f1e553] [cursor=pointer]:
+      - /url: /clientes
+    - link "Financeiro" [ref=f1e560] [cursor=pointer]:
+      - /url: /financeiro
+    - link "Serviços" [ref=f1e565] [cursor=pointer]:
+      - /url: /servicos

@@ -1,0 +1,42 @@
+- generic [ref=f1e336]:
+  - banner [ref=f1e337]:
+    - img "JR Barbershop" [ref=f1e340]
+    - generic [ref=f1e341]:
+      - button "Ativar tema claro" [ref=f1e342]
+      - button "Ocultar valores financeiros" [ref=f1e349]
+      - button "Menu da conta" [ref=f1e355]: AT
+  - main [ref=f1e356]:
+    - generic [ref=f1e357]:
+      - generic [ref=f1e358]:
+        - heading "Bom dia, Administrador Teste!" [level=2] [ref=f1e359]
+        - paragraph [ref=f1e360]: Você tem 0 cortes hoje.
+      - 'button "Hoje: recebido R$ 0,00, a receber R$ 0,00. Abrir financeiro" [ref=f1e362]':
+        - generic [ref=f1e363]:
+          - heading "Hoje" [level=2] [ref=f1e364]
+          - generic [ref=f1e365]:
+            - generic [ref=f1e366]:
+              - paragraph [ref=f1e367]: Recebido
+              - paragraph [ref=f1e368]: R$ 0,00
+            - generic [ref=f1e369]:
+              - paragraph [ref=f1e370]: A receber
+              - paragraph [ref=f1e371]: R$ 0,00
+      - region "Agenda de hoje" [ref=f1e374]:
+        - generic [ref=f1e375]:
+          - heading "Agenda de hoje" [level=2] [ref=f1e376]
+          - link "Ver agenda completa" [ref=f1e377] [cursor=pointer]:
+            - /url: /agenda
+        - generic [ref=f1e383]:
+          - heading "Agenda livre hoje" [level=2] [ref=f1e384]
+          - paragraph [ref=f1e385]: Toque em "Novo agendamento" para marcar o primeiro corte.
+  - button "Novo agendamento" [ref=f1e386]
+  - navigation "Principal" [ref=f1e388]:
+    - link "Início" [ref=f1e389] [cursor=pointer]:
+      - /url: /
+    - link "Agenda" [ref=f1e394] [cursor=pointer]:
+      - /url: /agenda
+    - link "Clientes" [ref=f1e398] [cursor=pointer]:
+      - /url: /clientes
+    - link "Financeiro" [ref=f1e405] [cursor=pointer]:
+      - /url: /financeiro
+    - link "Serviços" [ref=f1e410] [cursor=pointer]:
+      - /url: /servicos

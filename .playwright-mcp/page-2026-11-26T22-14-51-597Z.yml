@@ -1,0 +1,4 @@
+- generic [active] [ref=e1]:
+  - status "Loading Grafana" [ref=e5]
+  - main [ref=e11]
+  - log [ref=e13]
